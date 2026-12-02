@@ -41,3 +41,7 @@ This project helped me improve my Power BI and data analysis skills while unders
 ## Created by : Payal Sharma
 
 ## Role: Aspiring Data Analyst
+
+## Dashboard Preview
+![Supply Chain Dashboard](Supply_Chain_Dashboard.png)
+
